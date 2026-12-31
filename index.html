@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Before 2027 Begins — For my love</title>
+<meta name="description" content="Surat digital Tahun Baru 2027 untuk my love: ucapan terima kasih, potongan cerita, dan harapan.">
+<link rel="icon" href="assets/icons/clover.svg">
+<meta name="claude:search" content="Surat tahun baru 2027 yg dibuka seperti kado: pita, amplop bersegel tulip, tulisan tangan yg muncul sendiri, dan separuh tulip untuk digambar.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="kado" class="aktif">
+  <p class="k-kecil">Untuk kamu,</p>
+  <canvas id="aksara" width="600" height="720" role="img" aria-label="Tulip yg tersusun dari huruf nama my love"></canvas>
+  <p class="k-nama">my love</p>
+  <p class="k-kecil">menuju 2027</p>
+  <button class="pil" id="b1">Buka</button>
+</section>
+<section id="sampul">
+  <div>Untuk 2027</div>
+  <button class="amplop" id="b2" aria-label="Buka suratnya">
+    <i class="surat-kecil"></i>
+    <svg class="saku" viewBox="0 0 155 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0L77.5 62L155 0V100H0Z" fill="#f1e7d3"/><path d="M0 100L62 48M155 100L93 48M0 0L77.5 62L155 0" stroke="#0002" fill="none"/></svg>
+    <svg class="tutup" viewBox="0 0 155 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0L77.5 62L155 0Z" fill="#eadfc8" stroke="#0002"/></svg>
+    <span class="segel"><canvas class="mini" width="200" height="200"></canvas></span>
+  </button>
+  <div>Tahan segelnya</div>
+</section>
+<section id="buket">
+  <video id="film" src="assets/buket.mp4" muted playsinline preload="auto"></video>
+  <p id="kata" aria-live="polite"></p>
+  <button class="pil" id="baca">Baca suratnya</button>
+</section>
+<section id="surat">
+  <div>Untuk 2027</div>
+  <div class="kertas" id="kertas">
+    <span class="cap">P</span>
+    <small class="label">01 — Sebuah catatan dariku</small>
+    <div id="teks"></div>
+    <div id="akhir">
+      <canvas id="gambar" width="480" height="480" aria-label="Lengkapi separuh tulip dengan jarimu"></canvas>
+      <p id="ket" aria-live="polite">Separuhnya lagi bagianmu. Ikuti titik-titiknya.</p>
+      <button class="teks-btn" id="bantu">Lengkapi otomatis</button>
+      <button class="pil" id="terus">Masih ada lagi</button>
+    </div>
+  </div>
+  <div><button id="jeda">Jeda</button><button id="semua">Baca semuanya</button></div>
+</section>
+<section id="lanjut">
+  <nav id="nav" aria-label="Bagian surat"><a href="#galeri">Cerita</a><a href="#syukur">Syukur</a><a href="#harapan">Harapan</a><a href="#tutup">Penutup</a></nav>
+  <div class="bab" id="galeri"><h2>Potongan cerita kita</h2><p>Bukan tentang tahun yg sempurna. Hanya kumpulan momen kecil yg bikin tahun ini berasa berarti.</p>
+    <div class="foto" id="foto"></div></div>
+  <div class="bab" id="syukur"><h2>Terima kasih, untuk hal-hal ini.</h2>
+    <div class="terima"><small>01</small><b>Karena mau mendengarkan</b>Terima kasih udah memberi ruang untuk bercerita, bahkan saat kata-kata aku belum tersusun rapi.</div>
+    <div class="terima"><small>02</small><b>Karena tidak buru-buru menilai</b>Terima kasih karena perasaan kita boleh hadir tanpa harus langsung dianggap salah.</div>
+    <div class="terima"><small>03</small><b>Karena tetap mau memahami</b>Terima kasih untuk usaha melihat sesuatu dari sudut pandang yg mungkin berbeda.</div>
+    <div class="terima"><small>04</small><b>Karena kita masih belajar</b>Terima kasih karena kita sama-sama punya ruang untuk bertumbuh dan memperbaiki diri.</div></div>
+  <div class="bab" id="harapan"><h2>Semoga kita terus belajar memahami.</h2><div class="dua"><div>
+    <p>Aku ga berharap kita melewati tahun tanpa perbedaan pendapat.</p>
+    <p>Aku hanya berharap, ketika momen itu datang, kita tetap memilih untuk saling mendengarkan, bukan berasumsi. Berbicara, bukan saling mendiamkan. dan Bersikap lembut, bukan saling menghakimi.</p>
+    <p>Semoga kita semakin baik dalam menyampaikan perasaan, mengenali kebutuhan satu sama lain, dan memberi ruang untuk menjadi manusia yg belum sempurna.</p>
+    <p>Ga harus selalu berjalan sempurna. Ga harus selalu memahami semuanya dalam satu waktu. Semoga kita tidak berhenti mencoba.</p></div>
+    <blockquote lang="en">“I don't need us to be perfect. I just hope we never stop trying to understand each other.”</blockquote></div></div>
+  <div class="bab"><h2>Menuju tengah malam</h2><p id="hitung"></p><span class="satuan" id="satuan">jam : menit : detik</span>
+    <p><button class="pil" id="api">Nyalakan kembang api</button></p></div>
+  <div class="bab"><h2>Giliran kamu</h2><p>Tulis satu harapanmu untuk 2027, lalu terbangkan.</p>
+    <textarea id="balas" maxlength="300" aria-label="Harapanmu untuk 2027" placeholder="Di 2027 aku pengin…"></textarea>
+    <div class="aksi"><button class="pil" id="lampion">Terbangkan harapan</button></div><p id="status" aria-live="polite"></p></div>
+  <div class="bab" id="tutup"><small class="label">Untuk lembaran yg baru</small><h2>Selamat Tahun Baru, Putri.</h2><p>Terima kasih sudah menjadi bagian dari tahun ini.</p><p>Semoga kita terus bertumbuh, belajar, dan saling memahami.</p>
+    <button id="rahasia" aria-label="Buka pesan tersembunyi"><svg xmlns="http://www.w3.org/2000/svg" class="clover" viewBox="-55 -55 110 130" width="120" height="142" aria-hidden="true"><defs><radialGradient id="hijau" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="46"><stop stop-color="#4f6a4c"/><stop offset=".55" stop-color="#829879"/><stop offset="1" stop-color="#bdd1ae"/></radialGradient></defs><path d="M1 2C2 30 8 52 24 68" fill="none" stroke="#829879" stroke-width="4" stroke-linecap="round"/><g transform="rotate(45)"><path d="M0 -3C-6 -12-29 -18-27 -33C-25 -45-8 -47 0 -35C8 -47 25 -45 27 -33C29 -18 6 -12 0 -3Z" fill="url(#hijau)" stroke="#f0d9a8" stroke-width="1"/><path d="M0 -5V-33M0 -17L-12 -30M0 -17L12 -30" stroke="#e4efd8" stroke-width=".9" opacity=".6" fill="none"/></g><g transform="rotate(135)"><path d="M0 -3C-6 -12-29 -18-27 -33C-25 -45-8 -47 0 -35C8 -47 25 -45 27 -33C29 -18 6 -12 0 -3Z" fill="url(#hijau)" stroke="#f0d9a8" stroke-width="1"/><path d="M0 -5V-33M0 -17L-12 -30M0 -17L12 -30" stroke="#e4efd8" stroke-width=".9" opacity=".6" fill="none"/></g><g transform="rotate(225)"><path d="M0 -3C-6 -12-29 -18-27 -33C-25 -45-8 -47 0 -35C8 -47 25 -45 27 -33C29 -18 6 -12 0 -3Z" fill="url(#hijau)" stroke="#f0d9a8" stroke-width="1"/><path d="M0 -5V-33M0 -17L-12 -30M0 -17L12 -30" stroke="#e4efd8" stroke-width=".9" opacity=".6" fill="none"/></g><g transform="rotate(315)"><path d="M0 -3C-6 -12-29 -18-27 -33C-25 -45-8 -47 0 -35C8 -47 25 -45 27 -33C29 -18 6 -12 0 -3Z" fill="url(#hijau)" stroke="#f0d9a8" stroke-width="1"/><path d="M0 -5V-33M0 -17L-12 -30M0 -17L12 -30" stroke="#e4efd8" stroke-width=".9" opacity=".6" fill="none"/></g><circle r="3.5" fill="#f0d9a8"/></svg></button>
+    <p>Dengan tulus,<br>Dhika ♡</p><p><button id="ulang">Baca dari awal</button></p></div>
+  <button class="pil" id="atas" hidden aria-label="Kembali ke atas">↑</button>
+</section>
+<button id="musik" aria-pressed="false">♪ Musik</button>
+<dialog id="pop" aria-label="Kenangan"><div id="isipop"></div><form method="dialog"><button>Tutup</button></form></dialog>
+<script src="script.js"></script>
+</body>
+</html>
