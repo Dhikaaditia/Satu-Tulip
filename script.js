@@ -1,4 +1,3 @@
-
 const $=id=>document.getElementById(id);
 const SURAT=["Putri,",
 "Sebelum tahun ini berakhir, ada sesuatu yg mau aku sampaikan.",
