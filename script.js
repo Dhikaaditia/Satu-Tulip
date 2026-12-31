@@ -75,7 +75,7 @@ function mekar(){
   hujan();
 }
 const buka=html=>{$('isipop').innerHTML=html;$('pop').showModal()};
-[1,2,3,4,5].forEach(k=>{const b=document.createElement('button'),g=new Image();b.innerHTML='<i>♡</i>';b.setAttribute('aria-label','Foto '+k);
+[1,3,2,4,5].forEach(k=>{const b=document.createElement('button'),g=new Image();b.innerHTML='<i>♡</i>';b.setAttribute('aria-label','Foto '+k);
   g.alt='Foto '+k;g.onload=()=>b.querySelector('i').replaceWith(g);g.src=`assets/images/0${k}.jpg`;
   b.onclick=()=>{if(g.naturalWidth)buka(`<img src="${g.src}" alt="Foto ${k}">`)};$('foto').append(b)});
 $('terus').onclick=()=>tampil('lanjut');
